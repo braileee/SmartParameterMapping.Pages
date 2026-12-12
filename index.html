@@ -2,60 +2,206 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Smart Parameters Mapping – Privacy Policy</title>
+<title>Smart Parameters Mapping – User Guide</title>
 <style>
-  body { margin: 0; font: 15px/1.6 "Segoe UI", system-ui, sans-serif; color: #1d232a; background: #fff; }
-  header { background: #f4f6f8; border-bottom: 1px solid #dfe3e8; padding: 26px 16px; }
-  header div, main { max-width: 820px; margin: 0 auto; }
-  h1 { margin: 0 0 4px; font-size: 26px; color: #3f51b5; }
-  h2 { margin-top: 30px; font-size: 18px; border-bottom: 1px solid #dfe3e8; padding-bottom: 4px; }
-  main { padding: 8px 16px 50px; }
-  code { font-family: Consolas, monospace; font-size: 13px; background: #f0f2f5; padding: 1px 5px; border-radius: 3px; }
-  .muted { color: #5a6470; }
-  .note { background: #eef1fb; border-left: 4px solid #3f51b5; padding: 10px 14px; border-radius: 4px; }
+  @page { size: A4; margin: 20mm 18mm 22mm 18mm;
+          @bottom-center { content: "Smart Parameters Mapping – User Guide · page " counter(page); font: 9pt "Segoe UI", sans-serif; color: #777; } }
+  * { box-sizing: border-box; }
+  body { font: 10.5pt/1.5 "Segoe UI", Arial, sans-serif; color: #1d232a; margin: 0; }
+  header.cover { border-bottom: 3px solid #3f51b5; padding-bottom: 10px; margin-bottom: 18px; }
+  header.cover h1 { margin: 0; font-size: 26pt; color: #3f51b5; }
+  header.cover div { color: #5a6470; font-size: 11pt; }
+  h2 { font-size: 16pt; color: #3f51b5; margin: 26px 0 8px; padding-bottom: 4px; border-bottom: 1px solid #dfe3e8; page-break-after: avoid; }
+  h3 { font-size: 12pt; margin: 18px 0 6px; page-break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  code, pre { font-family: Consolas, "Cascadia Mono", monospace; font-size: 9.5pt; background: #f0f2f5; border-radius: 3px; }
+  code { padding: 1px 4px; }
+  pre { padding: 8px 10px; border: 1px solid #dfe3e8; white-space: pre-wrap; page-break-inside: avoid; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0 12px; page-break-inside: auto; }
+  tr { page-break-inside: avoid; }
+  th, td { text-align: left; vertical-align: top; padding: 5px 8px; border: 1px solid #dfe3e8; }
+  th { background: #f4f6f8; }
+  td:first-child { white-space: nowrap; font-weight: 600; }
+  .note { background: #eef1fb; border-left: 4px solid #3f51b5; padding: 8px 12px; margin: 10px 0; page-break-inside: avoid; }
+  .steps li { margin-bottom: 6px; }
+  .quick { background: #fafbff; border: 1px solid #c9d0f0; border-radius: 6px; padding: 4px 18px 10px; }
+  .break { page-break-before: always; }
+  kbd { border: 1px solid #bbb; border-bottom-width: 2px; border-radius: 3px; padding: 0 4px; font: 9pt Consolas, monospace; background: #fff; }
+  svg.ic { width: 1.25em; height: 1.25em; vertical-align: -0.28em; }
+  img.rb { width: 24px; height: 24px; vertical-align: middle; border: 1px solid #ccc; border-radius: 3px; padding: 1px; }
+  label.rd { white-space: nowrap; }
+  @media screen { body { max-width: 940px; margin: 0 auto; padding: 16px 24px 48px; } }
+  footer { margin-top: 30px; padding-top: 10px; border-top: 1px solid #dfe3e8; color: #5a6470; font-size: 9.5pt; }
+  footer a { color: #3f51b5; }
 </style>
 </head>
 <body>
-<header><div>
-  <h1>Privacy Policy</h1>
-  <div class="muted">Smart Parameters Mapping for Autodesk® Revit® · Publisher: Spark · Last updated: December 2026</div>
-</div></header>
-<main>
 
-<p class="note"><b>In short:</b> Smart Parameters Mapping does not collect, transmit or sell any personal or usage data. Everything stays on your computer.</p>
+<header class="cover">
+  <h1>Smart Parameters Mapping</h1>
+  <div>User Guide · Autodesk® Revit® 2022 – 2027 · Version 1.0.0</div>
+</header>
 
-<h2>What the add-in does not do</h2>
+<p>Smart Parameters Mapping sets parameter values on Revit elements with <b>rules</b>. A rule says <i>which elements are checked</i>,
+<i>which elements receive values</i> and <i>which values are written</i>. Nothing changes in the model until you have looked at the
+<b>preview</b> and clicked <b>Apply</b>.</p>
+
+<h2>Quick Start Guide</h2>
+<div class="quick">
+<h3>Before you start</h3>
+<p>Open a Revit project. The add-in is on the <b>Add-Ins</b> tab, panel <b>Smart Parameters Mapping</b>. Click the button <img class="rb" alt="ribbon button" src="data:image/png;base64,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"> to open the
+rules pane; you can dock it next to the Properties palette. Press <kbd>F1</kbd> while pointing at the button, or click the <b>Help</b> button next to it, to open this guide.</p>
+
+<h3>Example: write a code into the Comments of all windows whose Mark is "W1"</h3>
+<ol class="steps">
+  <li>Click <svg class="ic" viewBox="0 0 24 24" aria-label="Plus"><path fill="#3f51b5" d="M19,13H13V19H11V13H5V11H11V5H13V11H19V13Z"/></svg> above the rule list and give the rule a name, for example <i>Window comments</i>.</li>
+  <li>Under <b>1. Input</b> leave <b>Model</b> on <i>This model</i>, set <b>Elements from</b> to <i>Whole model</i> (or <i>Active view</i> / <i>Selection</i>)
+      and add the category <b>Windows</b>. <b>Always pick a category</b>: it makes the rule much faster on large models.</li>
+  <li>Click <b>+ Condition</b>, choose the parameter <b>Mark</b>, the operator <b>equals</b> and the value <b>W1</b>.</li>
+  <li>Under <b>2. Output</b> choose <b>Same elements</b>, click <b>+ Parameter</b>, choose <b>Comments</b> and type the value, for example <code>Type A</code>.</li>
+  <li>Click <b>Preview Rule</b> (bottom right). The table below the output lists every element that will change with its old and new value.</li>
+  <li>Click <b>Apply</b>. All values are written in one transaction. Press <kbd>Ctrl</kbd>+<kbd>Z</kbd> in Revit to undo them.</li>
+  <li>Click the <b>Save</b> icon <svg class="ic" viewBox="0 0 24 24" aria-label="ContentSave"><path fill="#3f51b5" d="M15,9H5V5H15M12,19A3,3 0 0,1 9,16A3,3 0 0,1 12,13A3,3 0 0,1 15,16A3,3 0 0,1 12,19M17,3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V7L17,3Z"/></svg> (floppy disk) in the rule list toolbar to keep your rules.</li>
+</ol>
+<p class="note"><b>Tip:</b> use <b>Select</b> and <b>Isolate</b> next to the preview to see the affected elements in Revit before you apply.</p>
+</div>
+
+<h2 class="break">1. The window</h2>
+<table>
+<tr><th>Area</th><th>Description</th></tr>
+<tr><td>Rules tab</td><td>The rule list on the left and the editor on the right. The name of the current rule is always shown on top of the editor.</td></tr>
+<tr><td>History tab</td><td>The last runs in the model, 100 unless you change it (see section 9).</td></tr>
+<tr><td>Logs tab</td><td>The add-in log (see section 9).</td></tr>
+<tr><td>Bottom bar</td><td>The status line, <b>Preview Rule</b> (the selected rule) and <b>Preview All Rules</b> (every checked rule).</td></tr>
+<tr><td>Version, Help, Privacy</td><td>Top right corner: the version (for example <code>v1.0.0-prod</code>), a <b>Help</b> link that opens this guide online, a <b>Privacy</b> link that opens the privacy policy online and a <b>Contact</b> link that opens the website of the author. <kbd>F1</kbd> on the ribbon button opens the copy of the guide that is installed with the add-in, so it also works without internet.</td></tr>
+</table>
+<p>When the pane is too narrow for a row, its labels, drop-downs and check boxes are stacked one below another and get the same width.</p>
+
+<h2>2. The rule list</h2>
+<table>
+<tr><th>Control</th><th>Description</th></tr>
+<tr><td><svg class="ic" viewBox="0 0 24 24" aria-label="Plus"><path fill="#3f51b5" d="M19,13H13V19H11V13H5V11H11V5H13V11H19V13Z"/></svg></td><td>New rule.</td></tr>
+<tr><td><svg class="ic" viewBox="0 0 24 24" aria-label="Refresh"><path fill="#555" d="M17.65,6.35C16.2,4.9 14.21,4 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20C15.73,20 18.84,17.45 19.73,14H17.65C16.83,16.33 14.61,18 12,18A6,6 0 0,1 6,12A6,6 0 0,1 12,6C13.66,6 15.14,6.69 16.22,7.78L13,11H20V4L17.65,6.35Z"/></svg></td><td>Refresh the parameters, categories and linked models from the Revit model. Use it after you created new parameters while the pane was open. In a narrow list the buttons that do not fit are in the menu of the three dots.</td></tr>
+<tr><td><svg class="ic" viewBox="0 0 24 24" aria-label="ContentSave"><path fill="#3f51b5" d="M15,9H5V5H15M12,19A3,3 0 0,1 9,16A3,3 0 0,1 12,13A3,3 0 0,1 15,16A3,3 0 0,1 12,19M17,3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V7L17,3Z"/></svg></td><td>Saves all rules to your Windows user profile (<code>%AppData%\SmartParametersMapping</code>). If rules have unsaved changes, the add-in asks before you preview or close.</td></tr>
+<tr><td><svg class="ic" viewBox="0 0 24 24" aria-label="Pencil"><path fill="#3f51b5" d="M20.71,7.04C21.1,6.65 21.1,6 20.71,5.63L18.37,3.29C18,2.9 17.35,2.9 16.96,3.29L15.12,5.12L18.87,8.87M3,17.25V21H6.75L17.81,9.93L14.06,6.18L3,17.25Z"/></svg></td><td>Rename the rule (also F2 or double-click).</td></tr>
+<tr><td><svg class="ic" viewBox="0 0 24 24" aria-label="ContentCopy"><path fill="#3f51b5" d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z"/></svg> <svg class="ic" viewBox="0 0 24 24" aria-label="Delete"><path fill="#555" d="M6,19A2,2 0 0,0 8,21H16A2,2 0 0,0 18,19V7H6V19M19,4H15.5L14.5,3H9.5L8.5,4H5V6H19V4Z"/></svg></td><td>Duplicate or delete the rule.</td></tr>
+<tr><td>Drag</td><td>Drag a rule up or down in the list to sort the rules (also Alt+Up / Alt+Down); a line shows where it will be placed. The order is saved at once and is the order in which <b>Preview All Rules</b> runs the rules.</td></tr>
+<tr><td><svg class="ic" viewBox="0 0 24 24" aria-label="Dots"><path fill="#555" d="M12,16A2,2 0 0,1 14,18A2,2 0 0,1 12,20A2,2 0 0,1 10,18A2,2 0 0,1 12,16M12,10A2,2 0 0,1 14,12A2,2 0 0,1 12,14A2,2 0 0,1 10,12A2,2 0 0,1 12,10M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4Z"/></svg></td><td>Import rules from a JSON file; export the selected rule or all rules. Use this to share rules with colleagues.</td></tr>
+<tr><td><svg class="ic" viewBox="0 0 24 24" aria-label="ChevronsLeft"><path fill="#555" d="M18.41,7.41L17,6L11,12L17,18L18.41,16.59L13.83,12L18.41,7.41M12.41,7.41L11,6L5,12L11,18L12.41,16.59L7.83,12L12.41,7.41Z"/></svg> <svg class="ic" viewBox="0 0 24 24" aria-label="ChevronsRight"><path fill="#555" d="M5.59,7.41L7,6L13,12L7,18L5.59,16.59L10.17,12L5.59,7.41M11.59,7.41L13,6L19,12L13,18L11.59,16.59L16.17,12L11.59,7.41Z"/></svg></td><td>Hide or show the list. Drag the splitter to resize it.</td></tr>
+<tr><td>Check box</td><td>Includes the rule in <b>Preview All Rules</b>.</td></tr>
+</table>
+<p>Each rule has two tabs: <b>Rule</b> (what the rule does) and <b>Settings</b> (see section 8).
+At the top of the <b>Rule</b> tab, <b>Type</b> selects <b>Mapping</b> (copy values between elements) or <b>Link</b> (take values from an Excel or CSV file).</p>
+
+<h2>3. Input: which elements are checked</h2>
+<table>
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>Model</td><td><b>This model</b>, one loaded <b>Revit link</b> or all links. Elements of linked models are read only.</td></tr>
+<tr><td>Elements from</td><td><b>Selection</b>, <b>Active view</b> or <b>Whole model</b>.</td></tr>
+<tr><td>Category</td><td>Type to search, then click <b>Add</b>. Remove a category with the × on its chip. Without a category every element is checked and every parameter is listed, which can be slow on large models (the editor shows a warning <svg class="ic" viewBox="0 0 24 24" aria-label="Alert"><path fill="#f57c00" d="M13,14H11V10H13M13,18H11V16H13M1,21H23L12,2L1,21Z"/></svg>).</td></tr>
+</table>
+
+<h3>Conditions</h3>
+<p>Conditions limit the checked elements, like the Revit Filters dialog. A condition has a <b>parameter</b>, an <b>operator</b> and a <b>value</b>.
+The data type (string, integer, double, Yes/No, element) and whether it is an instance or type parameter are detected and shown next to the parameter.
+The value list offers the values found in the model.</p>
 <ul>
-  <li>It makes no network connections, has no telemetry, analytics, advertising or account system, and does not check for updates online.</li>
-  <li>It does not send your models, rules, files or logs to the publisher or to any third party.</li>
-  <li>Opening the online documentation, if you choose to, only starts your web browser; the add-in itself sends nothing.</li>
+  <li><b>Operators:</b> equals, does not equal, contains, does not contain, begins with, does not begin with, ends with, does not end with, greater than, greater or equal, less than, less or equal, is empty, is not empty.</li>
+  <li><b>Groups:</b> the conditions of a group are combined with <b>AND</b> (all true), <b>OR</b> (any true), <b>XOR</b> (exactly one true) or <b>NOR</b> (none true). Conditions are kept in groups: <b>+ Group</b> adds a group with its first condition, <b>+ Condition</b> inside the group adds another one to it and <b>+ Inner group</b> adds a nested group. The bin icon of a group deletes the group with all its conditions. Without groups every element of the chosen categories matches. With two or more groups, <b>Between groups</b> sets how the groups are combined.</li>
+  <li><b>Use expression:</b> compute the value with C# or Python (section 5). Click the <svg class="ic" viewBox="0 0 24 24" aria-label="Help"><path fill="#3f51b5" d="M11,18H13V16H11V18M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20M12,6A4,4 0 0,0 8,10H10A2,2 0 0,1 12,8A2,2 0 0,1 14,10C14,12 11,11.75 11,15H13C13,12.75 16,12.5 16,10A4,4 0 0,0 12,6Z"/></svg> next to the group buttons for a short reminder.</li>
 </ul>
 
-<h2>What is stored on your computer</h2>
+<h2>4. Output: which elements receive values</h2>
+<table>
+<tr><th>Target</th><th>Description</th></tr>
+<tr><td>Same elements</td><td>The checked elements themselves.</td></tr>
+<tr><td>Related element</td><td>Each input element leads to the element(s) that receive the values. Choose the relation:
 <ul>
-  <li><b>Your rules</b> and settings in <code>%AppData%\SmartParametersMapping</code> (for your Windows user only).</li>
-  <li><b>Run history</b> (the last 100 runs per model: changed elements, parameters, old and new values) in <code>%AppData%\SmartParametersMapping\History</code>.</li>
-  <li><b>Log files</b> in <code>%AppData%\SmartParametersMapping\Logs</code>. They contain technical messages (starts, previews, applies, errors, rule names and counts) and are shown in the <b>Logs</b> tab. They are never sent anywhere. If you contact support, you decide whether to share them.</li>
-  <li><b>Files you choose</b>: Excel / CSV files used by Link rules are only read; rule files you export or import (JSON) are written or read at the location you pick.</li>
+<li><b>Type</b> – the type of the input element (family type, wall type …). The value is written to the type, so it changes every element of that type.</li>
+<li><b>Host</b> – the element the input element is placed on: the wall, floor, ceiling or roof of a door, window or other hosted family, or the element an opening cuts. A nested family without a host gives its parent family. Example: input <i>Doors</i>, their walls receive the value.</li>
+<li><b>Attached (Hosted)</b> – the opposite of Host: every element whose host is the input element. For a wall, floor, roof or ceiling these are its doors, windows, other inserts, openings and embedded walls; for any element also the families and openings hosted by it. One input element can have many hosted elements and each receives the value calculated from its host; input elements that host nothing are skipped. Example: input <i>Walls</i>, their doors and windows receive the Mark of the wall. Add categories in the <b>Category</b> box below the relation to limit them, e.g. only <i>Windows</i>; without a category every attached element receives the value.</li>
+<li><b>Room</b> – the room the input element is in. For a family it is its room, or for doors and windows the room it opens from, otherwise the room it opens to. For other elements it is the room at their location point or at the middle of their location line.</li>
+<li><b>Level</b> – the level of the input element; when it has none, the level of its Level, Reference Level, Schedule Level or Base Constraint parameter.</li>
+<li><b>Nested families</b> – the value goes down from each input family to the nested (shared) families placed directly inside it. One input element can have many nested families and each receives the value calculated from its parent; input elements without nested families are skipped. Only shared nested families exist as elements of the model, so only they can receive values. Example: input <i>Doors</i>, their nested handles receive the Mark of the door. The <b>Category</b> box limits them to categories as well.</li>
+<li><b>Parent families</b> – the opposite of Nested families: the input elements are nested (shared) families and the value goes up to the family that contains each of them. Example: input nested handles, the doors that contain them receive the value.</li>
 </ul>
-<p>Uninstalling the add-in deletes this data (rules, history and logs in <code>%AppData%\SmartParametersMapping</code> of the user who uninstalls). You can also delete the folder yourself at any time (close Revit first). Nothing is stored anywhere else.</p>
+Input elements for which no related element is found are listed in the preview messages (except for Attached (Hosted) and Nested families). The question marks next to the three choices show a short explanation.</td></tr>
+<tr><td>Other elements</td><td>Elements of chosen categories that match output conditions. A condition can compare a parameter with an <b>input parameter</b> of the checked element, so each element receives the values of its own match (for example spaces whose <i>Number</i> equals the input element's <i>Number</i>, with a linked model as input).</td></tr>
+</table>
+<p>Under <b>Parameters to set</b>, click <b>+ Parameter</b> for each parameter to write: choose the parameter and enter the value, or tick <b>Use expression</b>.
+Yes/No parameters show two options, <label class="rd">(&#9679;) Yes</label> and <label class="rd">(&#9675;) No</label>; <b>No</b> is the default. When you pick a different parameter, the old value is replaced (a Yes/No parameter never keeps text such as <i>NEWTEST</i>). In expressions and files, Yes/No, True/False and 1/0 are accepted. Element parameters accept a name such as <i>Level 1</i> or an element id. Workset is set by name.</p>
 
-<h2>Changes to your Revit models</h2>
-<p>The add-in changes parameter values in your model only when you click <b>Apply</b> after a preview, in one undoable Revit transaction.</p>
+<h2>5. Values and expressions</h2>
+<p>A value can be <b>fixed text</b>, a <b>template</b> or an <b>expression</b>.</p>
+<ul>
+  <li><b>Template:</b> <code>{Mark}-{Level}</code> reads parameters of the checked element; <code>{target.Mark}</code> reads the element that receives the value. Use <code>{{</code> and <code>}}</code> for literal braces.</li>
+  <li><b>C#</b> (Roslyn) and <b>Python</b> (IronPython) expressions have full access to the Revit API. Write a single expression, or several statements (C#: use <code>return</code>; Python: assign <code>result</code>).</li>
+</ul>
+<pre>// C#
+text.ToUpper().Replace(" ", "_")
+var w = number; return w &gt;= 900 ? "WIDE" : "STANDARD";
 
-<h2>Scripts</h2>
-<p>C# and Python expressions in rules run locally with your Windows permissions and have full access to the Revit API. They are written by you or by people you choose to trust: only import rules from sources you trust.</p>
+# Python
+value.zfill(3)
+import re
+result = re.sub('[ ]+', '_', text)</pre>
+<table>
+<tr><th>Variable</th><th>Meaning</th></tr>
+<tr><td>value, text, number</td><td>The current value as object, text and number.</td></tr>
+<tr><td>element, doc</td><td>The Revit <code>Element</code> and <code>Document</code>.</td></tr>
+<tr><td>source, target</td><td>The checked element and the element that receives the value.</td></tr>
+<tr><td>sources</td><td>All matched checked elements (for example to count or number them).</td></tr>
+<tr><td>P("Name"), T("Name")</td><td>A parameter of the source or target element. The <b>Parameters</b> tab of the editor lists the parameters of the elements the expression works on: the input elements for an input condition, the output elements for a condition of <i>Other elements</i>. For the value of an output parameter, when other elements receive the value, the switch <b>Input elements</b> / <b>Output elements</b> above the list chooses whose parameters are shown: input parameters are inserted as <code>P</code>, parameters of the elements that receive the value as <code>T</code>. The search box filters the parameters by their name.</td></tr>
+<tr><td>C("Column")</td><td>A column of the matching Excel / CSV row (Link rules).</td></tr>
+</table>
+<p class="note">Python expressions can use the built-in modules <code>re</code>, <code>math</code>, <code>itertools</code>, <code>time</code>, <code>sys</code> and <code>clr</code> and any .NET type. Expressions run on your computer with your permissions: only import rules from people you trust.</p>
 
-<h2>Children</h2>
-<p>The add-in is a professional tool and is not directed at children.</p>
+<h2>6. Link rules (Excel / CSV)</h2>
+<p>Set <b>Type</b> to <b>Link</b> to take values from a spreadsheet.</p>
+<ol>
+  <li><b>File:</b> browse for an Excel file (.xlsx, .xlsm) or a text file (.csv, .tsv, .txt; the delimiter and encoding are detected). Choose the sheet and the header row. The first rows are shown in a preview grid; use <b>Reload</b> after the file changes.</li>
+  <li><b>Input:</b> choose categories and conditions as for Mapping rules, but a condition can compare a Revit parameter with a <b>column</b> of the file. Combine several conditions with AND / OR / XOR / NOR to find the row that belongs to each element.</li>
+  <li><b>Output:</b> for each Revit parameter to set, choose the column that provides its value. Templates read columns as <code>{Column}</code>, expressions as <code>C("Column")</code>.</li>
+</ol>
 
-<h2>Changes to this policy</h2>
-<p>If the add-in ever starts to handle data differently, this policy will be updated before that version is released, and the date above will change.</p>
+<h2>7. Preview and Apply</h2>
+<ul>
+  <li><b>Preview Rule</b> previews the selected rule; <b>Preview All Rules</b> previews every checked rule. The model is not changed.</li>
+  <li>The preview table shows <b>Status</b>, <b>State</b>, <b>Element</b>, <b>In Group</b>, <b>Parameter</b>, <b>Old value</b>, <b>New value</b>, <b>Rule</b> and <b>Message</b>. Drag the column borders to resize; the table scrolls sideways. Double-click a row to show the element in Revit.</li>
+  <li><b>Status</b> is <b>OK</b> when the change can be applied. <b>Warning</b> <svg class="ic" viewBox="0 0 24 24"><path fill="#f59e0b" d="M13,14H11V10H13M13,18H11V16H13M1,21H23L12,2L1,21Z"/></svg> means the value is skipped on purpose, for example the element is in a group. <b>Error</b> <svg class="ic" viewBox="0 0 24 24"><path fill="#d32f2f" d="M13,13H11V7H13M13,17H11V15H13M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z"/></svg> means the value cannot be written (a conflict between rules, a read-only parameter, a value Revit rejects). The icon in the <b>Status</b> header appears only when some row has a warning or an error (red if there is an error). Click the icon in a row for an explanation.</li>
+  <li><b>Elements in groups:</b> Revit does not allow their parameters to be changed from here. They are marked <b>In Group = Yes</b> with the state <b>To Skip (in group)</b>, and no new value is shown. When you click <b>Apply</b>, the add-in asks whether to apply the changes to the elements that are not in groups only, or cancel. After Apply their state is <b>Skipped (in group)</b>.</li>
+  <li><b>Select</b> and <b>Isolate</b> select or temporarily isolate the elements that will change. <b>Clear</b> removes the preview.</li>
+  <li><b>Apply</b> writes everything in one transaction (undo with <kbd>Ctrl</kbd>+<kbd>Z</kbd>). If a write fails, nothing is changed. If the model changed after the preview, run the preview again.</li>
+  <li>If you change a previewed rule, the preview is cleared and a message asks you to run it again.</li>
+</ul>
 
-<h2>Contact</h2>
-<p>Spark – <a href="mailto:s.pavlovitsky@gmail.com">s.pavlovitsky@gmail.com</a></p>
+<h2>8. Settings (per rule)</h2>
+<table>
+<tr><th>Setting</th><th>Description</th></tr>
+<tr><td>Use Revit's internal units for numbers</td><td>Off by default: decimal numbers (lengths, areas, volumes ...) are compared and written in the units shown in Revit, for example millimetres. When on, the rule reads and writes the units Revit stores internally (feet, square feet ...).</td></tr>
+</table>
 
-</main>
+<h2>9. History and Logs</h2>
+<p>The <b>History</b> tab lists the last runs in the model; select a run to see every changed element, parameter, old and new value. <b>100 runs</b> are kept per model; type another number (up to 1000) in <b>Keep … runs</b> and press Enter to change it. Older runs are removed from the file when the next run is saved.</p>
+<p>Type in the <b>search box</b> of the History tab to see only the runs and changed values that contain every word you typed (rule, element name or id, parameter, old or new value, status, message, time, scope).</p>
+<p>The <b>Logs</b> tab shows the add-in log (starts, previews, applies, saves and errors). <b>Refresh</b> reloads it, <b>Copy</b> copies the text and <b>Open folder</b> opens <code>%AppData%\SmartParametersMapping\Logs</code>. Send the log to support together with a description of a problem.</p>
+<p>A new log file is written for each day (<code>log-yyyy-mm-dd.txt</code>); the tab shows the file of today. Log files are kept for <b>15 days</b> and older ones are deleted automatically. To keep them longer, type another number of days in <b>Keep for … days</b> on the Logs tab and press Enter.</p>
+<p>The <b>search box</b> of the Logs tab shows the log entries of <b>all kept days</b> that contain every word you typed (for example <code>error apply</code>); an error is shown with its details. Clear the box to see the log of today again.</p>
+
+<h2>10. Troubleshooting</h2>
+<table>
+<tr><th>Problem</th><th>Solution</th></tr>
+<tr><td>The button is disabled</td><td>Open a project first.</td></tr>
+<tr><td>Preview is slow</td><td>Choose categories in the input and limit <b>Elements from</b> to the active view or a selection.</td></tr>
+<tr><td>A parameter is missing from the list</td><td>Choose its category first, or type the parameter name.</td></tr>
+<tr><td>"The plan is out of date"</td><td>The model changed after the preview. Click <b>Preview Rule</b> again.</td></tr>
+<tr><td>Values are off by a unit factor</td><td>Check the rule's <b>Settings</b> tab: numbers use the displayed units unless internal units are selected.</td></tr>
+<tr><td>Elements are marked "To Skip (in group)"</td><td>Ungroup them or edit the group, or exclude them with a condition.</td></tr>
+<tr><td>Other problems</td><td>See the <b>Logs</b> tab and contact support.</td></tr>
+</table>
+
+<footer>
+  <a href="PrivacyPolicy.html">Privacy policy</a> · <a href="License.rtf">License agreement</a> · Contact: Spark, Stanislau Paulavitski, <a href="https://stanislau.pages.dev/">stanislau.pages.dev</a>
+</footer>
 </body>
 </html>
